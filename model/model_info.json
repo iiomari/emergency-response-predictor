@@ -1,0 +1,75 @@
+{
+  "model": "Linear Regression (scikit-learn Pipeline)",
+  "features": [
+    "Hour",
+    "Area_Type",
+    "Road_Type",
+    "Weather",
+    "Visibility_m",
+    "Congestion_Index",
+    "Dispatch_Priority"
+  ],
+  "numeric_features": [
+    "Hour",
+    "Visibility_m",
+    "Congestion_Index"
+  ],
+  "categorical_features": [
+    "Area_Type",
+    "Road_Type",
+    "Weather",
+    "Dispatch_Priority"
+  ],
+  "categories": {
+    "Area_Type": [
+      "Rural",
+      "Suburban",
+      "Urban"
+    ],
+    "Road_Type": [
+      "Arterial",
+      "Collector",
+      "Interstate",
+      "Local"
+    ],
+    "Weather": [
+      "clear",
+      "fog",
+      "rain",
+      "snow"
+    ],
+    "Dispatch_Priority": [
+      "High",
+      "Medium",
+      "Standard"
+    ]
+  },
+  "numeric_ranges": {
+    "Hour": {
+      "min": 0.0,
+      "max": 23.0,
+      "median": 12.0
+    },
+    "Visibility_m": {
+      "min": 66.4,
+      "max": 15000.0,
+      "median": 2715.3
+    },
+    "Congestion_Index": {
+      "min": 2.2,
+      "max": 100.0,
+      "median": 79.6
+    }
+  },
+  "target": "Actual_Response_Time_min",
+  "target_train": {
+    "min": 5.0,
+    "median": 20.4,
+    "max": 56.6
+  },
+  "train_rows": 6570,
+  "test_rows": 1643,
+  "test_mae": 3.0,
+  "baseline_test_mae": 6.21,
+  "sklearn_version": "1.8.0"
+}

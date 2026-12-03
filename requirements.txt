@@ -1,0 +1,6 @@
+streamlit>=1.46
+pandas>=2.0
+# Use the same scikit-learn version for export_model.py and app.py,
+# because the saved model file depends on it.
+scikit-learn==1.8.0
+joblib>=1.3

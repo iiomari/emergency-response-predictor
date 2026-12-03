@@ -1,0 +1,5 @@
+# The dataset stays local; the deployed app only needs the exported model in model/
+data/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
